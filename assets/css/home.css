@@ -533,15 +533,14 @@ a.paper__title:hover { color: var(--accent); }
   a { color: black; text-decoration: none; }
 }
 
-/* paper links row ([Paper]) */
-.paper__links {
-  margin-top: 0.3rem;
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: 0.82rem;
-}
+/* inline [Paper] link after the title */
 .paper__link {
+  margin-left: 0.3rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
   color: var(--link);
   text-decoration: none;
-  font-weight: 500;
 }
 .paper__link:hover { text-decoration: underline; }
